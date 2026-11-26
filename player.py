@@ -25,10 +25,9 @@ class Goku(pygame.sprite.Sprite):
         self.vitesse = 6
         self.dernier_tir = 0
         self.delai_tir = 250  # ( Temps en ms entre deux tirs a tester )
-    def uptade (self):
-    def tirer (self) :
+    #def uptade (self):
+    #def tirer (self) :
         
-
 
 
 
